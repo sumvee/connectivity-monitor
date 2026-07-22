@@ -1,0 +1,4 @@
+# compiled binary — build with: swiftc -O ConnectivityMonitor.swift -o connectivity-monitor
+connectivity-monitor
+
+.DS_Store
